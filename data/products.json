@@ -1,0 +1,40 @@
+{
+  "store": {
+    "name": "Example Shop",
+    "link": "https://shop.example.com",
+    "description": "Example product feed for Google Merchant Center",
+    "currency": "USD",
+    "brand": "Example Brand",
+    "shipping": { "country": "US", "service": "Standard", "price": 5.0 }
+  },
+  "items": [
+    {
+      "id": "SKU-001",
+      "title": "Wool hat, grey",
+      "description": "A soft grey wool hat. Sample product for the feed example.",
+      "link": "https://shop.example.com/products/wool-hat",
+      "image_link": "https://shop.example.com/img/wool-hat.jpg",
+      "price": 29.0,
+      "availability": "in_stock",
+      "google_product_category": "Apparel & Accessories > Clothing Accessories > Hats",
+      "product_type": "Hats",
+      "color": "grey",
+      "material": "wool"
+    },
+    {
+      "id": "SKU-002",
+      "title": "Linen towel, natural",
+      "description": "A natural linen towel. Sample product for the feed example.",
+      "link": "https://shop.example.com/products/linen-towel",
+      "image_link": "https://shop.example.com/img/linen-towel.jpg",
+      "additional_image_link": ["https://shop.example.com/img/linen-towel-2.jpg"],
+      "price": 19.0,
+      "availability": "preorder",
+      "availability_date": "2027-02-01T00:00+01:00",
+      "google_product_category": "Home & Garden > Linens & Bedding > Towels",
+      "product_type": "Towels",
+      "color": "natural",
+      "material": "linen"
+    }
+  ]
+}

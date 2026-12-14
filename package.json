@@ -1,0 +1,12 @@
+{
+  "name": "merchant-center-feed-example",
+  "version": "1.0.0",
+  "description": "Google Merchant Center product feed (RSS with g: fields), served by a tiny Node server",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --env-file=.env server.mjs"
+  }
+}

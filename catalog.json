@@ -1,0 +1,10 @@
+{
+  "slug": "merchant-center-feed",
+  "name": "Google Merchant Center feed",
+  "category": "google",
+  "summary": "A valid Merchant Center product feed (RSS with g: fields, availability, preorder) from one JSON file, ids matching GA4.",
+  "usedIn": ["Badstueshop"],
+  "language": "JavaScript (Node 22)",
+  "needs": ["STORE_NAME", "SITE_URL", "CURRENCY"],
+  "deployable": true
+}

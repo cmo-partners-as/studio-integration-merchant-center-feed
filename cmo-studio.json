@@ -1,0 +1,50 @@
+{
+  "name": "Google Merchant Center product feed",
+  "description": "A product feed for Google Merchant Center (RSS with g: fields), served from a small Node app. Edit one JSON file to list your products.",
+  "runtime": "node",
+  "startup": "npm start",
+  "database": false,
+  "mail": false,
+  "category": "Websites and forms",
+  "env": [
+    {
+      "name": "STORE_NAME",
+      "description": "Optional. Name of the shop, shown as the feed title.",
+      "secret": false
+    },
+    {
+      "name": "SITE_URL",
+      "description": "Optional. Your shop's public address, for example https://shop.example.com. Product links must be on this site.",
+      "secret": false
+    },
+    {
+      "name": "CURRENCY",
+      "description": "Optional. Currency of your prices, for example NOK or EUR.",
+      "secret": false
+    }
+  ],
+  "asks": [
+    "Replace the sample products with our product list",
+    "Show me the feed address to paste into Merchant Center",
+    "Check that the product ids match our GA4 item_id values"
+  ],
+  "seo": {
+    "audience_problem": "For small online shops that want their products in Google Shopping and free listings. Merchant Center needs a feed file at a public address. This gives you a valid feed with the g: fields, correct XML escaping and a preorder example, driven by one JSON file.",
+    "use_cases": [
+      "List products in Google Merchant Center for free listings",
+      "Keep the same product ids in the feed and in GA4",
+      "Mark products as in stock, out of stock or preorder"
+    ],
+    "search_phrases": [
+      "google merchant center feed xml",
+      "merchant center rss feed example",
+      "g:availability preorder",
+      "google shopping feed generator node"
+    ],
+    "after_deploy": [
+      "Open /feed/google.xml on the project's address and check the sample.",
+      "Edit data/products.json with your products and deploy again.",
+      "In Merchant Center add the feed address as a scheduled fetch."
+    ]
+  }
+}
