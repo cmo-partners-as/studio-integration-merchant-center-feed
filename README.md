@@ -55,3 +55,7 @@ Deploy as a Node project. The feed address is `https://<slug>.madebycmo.com/feed
 ## License
 
 MIT, CMO Partners AS.
+
+## Credit
+
+Built by CMO Partners. **Used in:** [Badstueshop](https://badstueshop.no/).
